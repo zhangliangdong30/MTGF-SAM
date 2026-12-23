@@ -10,6 +10,14 @@ It keeps only the model code, the core MTGF modules, the Jiuzhaigou dataset, and
 a concise training pipeline aligned with the experimental settings described in
 the paper.
 
+## Publication
+
+This repository accompanies the following paper, published in the *IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing* (IEEE JSTARS):
+
+> **MTGF-SAM: Multilevel Terrain-Gated Fusion of Segment Anything Model for Landslide Detection in Remote Sensing Imagery**
+
+- [Read the paper on IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11691586)
+
 ## Model Overview
 
 MTGF-SAM adapts SAM3 for geohazard segmentation by injecting terrain information
@@ -213,3 +221,5 @@ It reports binary landslide segmentation metrics:
 
 The training script evaluates the validation split after each epoch and evaluates
 both validation and test splits after loading the best checkpoint.
+
+
